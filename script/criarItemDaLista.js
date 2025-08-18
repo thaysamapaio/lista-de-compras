@@ -47,6 +47,18 @@ export function criarItemDaLista() {
     // Define o texto do parágrafo como o valor que o usuário digitou no input.
     nomeItem.innerText = inputItem.value;
 
+    //Inicializa botão excluir
+    const botao = document.createElement("button");
+    botao.classList.add = "botao-excluir";
+
+    const iconeExcluir = document.createElement("i");
+    iconeExcluir.className = "bi bi-trash";
+
+    botao.style.cursor = "pointer";
+
+    //Adiciona o icone excluir dentro do botão
+    botao.appendChild(iconeExcluir);
+
     // Adiciona o <p> com o nome do item dentro da <div> (o container).
     containerItemDaLista.appendChild(nomeItem);
 
